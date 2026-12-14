@@ -16,4 +16,10 @@ class MajorityElementTest {
         int[] nums = {2,2,1,1,1,2,2,};
         Assertions.assertThat(MajorityElement.majorityElement(nums)).isEqualTo(2);
     }
+
+    @Test
+    void case3() {
+        int[] nums = {2,2,1,1,1,2,2,4,2};
+        Assertions.assertThat(MajorityElement.majorityElement(nums)).isEqualTo(2);
+    }
 }
