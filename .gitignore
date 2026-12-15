@@ -2,3 +2,6 @@ build/
 .gradle/
 .idea/
 *.class
+.classpath
+.project
+.settings/
